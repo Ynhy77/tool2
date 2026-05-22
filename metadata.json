@@ -1,0 +1,6 @@
+{
+  "name": "AGM Tool",
+  "description": "Cyber-style server scanner and predictive simulation tool by AGM Network Technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
